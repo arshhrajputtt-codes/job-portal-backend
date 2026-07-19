@@ -130,3 +130,4 @@ pointed at the same Redis instance as the API.
 | GET | `/applications/mine` | Job seeker |
 | GET | `/applications/job/{job_id}` | Recruiter (own), Admin |
 | GET | `/users/me` | Authenticated |
+testing diffly again
